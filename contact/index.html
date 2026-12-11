@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJDF0XXMDE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JJDF0XXMDE');
+  </script>
+  <meta charset="UTF-8" />
+  <title>Contact DigiFab AI | Book a Discovery Call</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Book a discovery call with DigiFab AI or send a message. For professionals interested in Lead with AI and for organizations exploring AI training, strategy and implementation.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.digifab.ai/contact/">
+  <meta property="og:title" content="Contact DigiFab AI | Book a Discovery Call">
+  <meta property="og:description" content="Book a discovery call with DigiFab AI or send a message. For professionals interested in Lead with AI and for organizations exploring AI training, strategy and implementation.">
+  <meta property="og:image" content="https://www.digifab.ai/assets/logo-banner.jpg">
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://www.digifab.ai/contact/">
+  <meta property="twitter:title" content="Contact DigiFab AI | Book a Discovery Call">
+  <meta property="twitter:description" content="Book a discovery call with DigiFab AI or send a message. For professionals interested in Lead with AI and for organizations exploring AI training, strategy and implementation.">
+  <meta property="twitter:image" content="https://www.digifab.ai/assets/logo-banner.jpg">
+
+  <meta name="google-site-verification" content="Hde26ml0VPw3ycJvNqyK5VL_uQBWLxvjSGJyltAU8Mk" />
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Dr. Isil Berkun">
+  <link rel="canonical" href="https://www.digifab.ai/contact/">
+  <link rel="icon" type="image/png" href="/assets/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="https://unpkg.com/lucide@1.90.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <a href="/" class="logo">
+        <img src="/assets/logo-mark.png" alt="DigiFab AI">
+        <span>DigiFab AI</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="/professionals/">For Professionals</a>
+        <a href="/organizations/">For Organizations</a>
+        <a href="/about/">About</a>
+        <a href="/courses/">Courses</a>
+        <a href="/contact/" aria-current="page">Contact</a>
+      </nav>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="cta-buttons">
+        <a href="/professionals/#waitlist" class="btn btn-primary" data-track="waitlist_click">Join the waitlist</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="/professionals/" onclick="closeMobileMenu()">For Professionals</a>
+    <a href="/organizations/" onclick="closeMobileMenu()">For Organizations</a>
+    <a href="/about/" onclick="closeMobileMenu()">About</a>
+    <a href="/courses/" onclick="closeMobileMenu()">Courses</a>
+    <a href="/contact/" aria-current="page" onclick="closeMobileMenu()">Contact</a>
+    <a href="/professionals/#waitlist" onclick="closeMobileMenu()" data-track="waitlist_click">Join the waitlist</a>
+  </div>
+
+  <main>
+    <section class="lw-hero">
+      <div class="lw-wrap lw-split">
+        <div>
+          <p class="lw-eyebrow">Contact</p>
+          <h1 class="lw-h1">Let's talk.</h1>
+          <p class="lw-lead">Book a discovery call to talk through where you are, or send a message and we'll reply by email.</p>
+          <div class="lw-actions">
+            <a href="https://calendly.com/berkunis-digifab" target="_blank" rel="noopener" class="btn btn-primary" data-track="discovery_call_click">Book a discovery call</a>
+          </div>
+          <div class="lw-contact-links">
+            <a href="mailto:berkunis@digifab.ai"><i data-lucide="mail" style="width:18px;height:18px"></i> berkunis@digifab.ai</a>
+            <a href="https://www.linkedin.com/in/isilberkun/" target="_blank" rel="noopener"><i data-lucide="external-link" style="width:18px;height:18px"></i> LinkedIn</a>
+          </div>
+          <p class="lw-fine">Interested in Lead with AI? <a href="/professionals/#waitlist" style="color:var(--green-primary)" data-track="waitlist_click">Join the waitlist</a> to hear when it opens.</p>
+        </div>
+        <div>
+          <form class="lw-form" action="https://formspree.io/f/mgvrvqvo" method="POST" data-ajax data-ok="contactOk" data-event="contact_submit">
+            <div>
+              <label for="c-type">I'm enquiring as</label>
+              <select id="c-type" name="enquiring_as" required>
+                <option value="A professional">A professional</option>
+                <option value="An organization">An organization</option>
+              </select>
+            </div>
+            <div>
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="_replyto" type="email" autocomplete="email" placeholder="you@company.com" required>
+            </div>
+            <div>
+              <label for="location">Location <span class="opt">(optional)</span></label>
+              <input id="location" name="location" type="text" placeholder="City, country">
+            </div>
+            <div>
+              <label for="message">How can we help?</label>
+              <textarea id="message" name="message" placeholder="Tell us a little about your goals, team or use case." required></textarea>
+            </div>
+            <input type="hidden" name="_subject" value="New DigiFab AI Inquiry">
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <p class="lw-fine" style="margin-top:0">Your message will be sent directly to our team. We'll get back to you within 24 hours.</p>
+          </form>
+          <div class="lw-form-ok" id="contactOk" tabindex="-1" hidden>
+            <strong>Thank you.</strong> Your message is on its way, and we'll reply by email.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="footer-wrapper">
+    <footer class="lw-footer">
+      <div>
+        <div class="brand">DigiFab AI</div>
+        <p>Master AI. Get noticed. Advance your career.</p>
+        <p style="margin-top:10px">Home of Lead with AI, our program for working professionals, and of AI training, strategy and implementation for organizations.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="/professionals/">For Professionals</a>
+        <a href="/organizations/">For Organizations</a>
+        <a href="/about/">About</a>
+        <a href="/courses/">Courses</a>
+      </div>
+      <div>
+        <h4>Get started</h4>
+        <a href="/professionals/#waitlist" data-track="waitlist_click">Join the Lead with AI waitlist</a>
+        <a href="https://calendly.com/berkunis-digifab" target="_blank" rel="noopener" data-track="discovery_call_click">Book a discovery call</a>
+        <a href="/contact/">Contact</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="mailto:berkunis@digifab.ai">berkunis@digifab.ai</a>
+        <a href="https://www.linkedin.com/in/isilberkun/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://chat.whatsapp.com/FUXLsPzIjbj3fwvyWYCZAB" target="_blank" rel="noopener" lang="tr">Türkçe topluluk: A'dan Z'ye Yapay Zeka</a>
+      </div>
+    </footer>
+    <div class="lw-footer-bottom">
+      <span>© 2026 DigiFab AI</span>
+      <span>Collaborating worldwide</span>
+    </div>
+  </div>
+
+<!-- LinkedIn Message Button -->
+  <a href="https://www.linkedin.com/in/isilberkun/" class="chat-float" target="_blank" rel="noopener" aria-label="Message on LinkedIn">
+    <span class="whatsapp-tooltip">Message us</span>
+    <svg viewBox="0 0 24 24" fill="#fff" width="30" height="30"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"/></svg>
+  </a>
+
+  <script src="/assets/site.js"></script>
+</body>
+</html>

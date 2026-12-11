@@ -1,79 +1,39 @@
-# Property Valuation RAG System
+# digifab.ai
 
-> Layout-aware retrieval-augmented generation for real estate appraisal documents.
+Source for [www.digifab.ai](https://www.digifab.ai), served by GitHub Pages. Plain HTML, CSS and JavaScript; there is no build step.
 
-## Overview
+## Pages
 
-A production-ready RAG pipeline that enables accurate Q&A over real estate appraisal PDFs — including appraisals, MLS listings, and assessor records. Built with a custom PDF parser that understands document layout, preserving table structure and valuation context that standard chunkers destroy.
+| URL | File | Purpose |
+|---|---|---|
+| `/` | `index.html` | Home, written for working professionals |
+| `/professionals/` | `professionals/index.html` | Lead with AI, the flagship program, and its waitlist |
+| `/organizations/` | `organizations/index.html` | Corporate AI training, strategy, consulting and implementation |
+| `/about/` | `about/index.html` | Founder page |
+| `/courses/` | `courses/index.html` | LinkedIn Learning courses |
+| `/contact/` | `contact/index.html` | Discovery call and contact form |
 
-## Problem
+## Shared files
 
-- Standard PDF chunkers (recursive text splitters, page-level splits) destroy table structure in appraisal reports
-- Comparable sales grids, adjustment tables, and property detail sections get split across chunks, losing critical valuation context
-- Generic embeddings miss domain-specific relationships between properties, adjustments, and assessed values
+- `assets/site.css`: all styles. The original stylesheet comes first, followed by the 2027 layer (classes prefixed `lw-`).
+- `assets/site.js`: mobile menu, call-to-action tracking and in-place form submission for every page except For Organizations.
+- `assets/organizations.js`: the original page script (hero animation, demo carousel, case study cards).
 
-## Architecture
+## Forms
 
-```
-Appraisal PDFs (appraisals, MLS, assessor records)
-    │
-    ▼
-Layout-Aware PDF Parser
-    │  table + text extraction preserving spatial structure
-    ▼
-Custom Semantic Chunker
-    │  keeps appraisal tables & comp grids intact
-    ▼
-Embedding + Vector Store
-    │  Local:  ChromaDB
-    │  Prod:   Vertex AI Vector Search
-    ▼
-Retrieval + Grounded Generation
-    │  Gemini 1.5 Pro with source attribution
-    ▼
-FastAPI Endpoint
-```
+The contact form and the Lead with AI waitlist both post to the same Formspree form. Waitlist submissions arrive with the subject "Lead with AI waitlist signup". To send them to a separate Formspree form, change the `action` of the waitlist form in `professionals/index.html`.
 
-## Tech Stack
+## Preview locally
 
-| Component | Technology |
-|---|---|
-| Language | Python 3.11+ |
-| PDF Parsing | Layout-aware parser (preserves tables and spatial structure) |
-| Chunking | Custom semantic chunker |
-| Vector Store (local) | ChromaDB |
-| Vector Store (production) | Vertex AI Vector Search |
-| LLM | Google Gemini 1.5 Pro |
-| API | FastAPI |
-| Cloud | Google Cloud Platform |
-
-## How to Run
-
-### Prerequisites
-
-- Python 3.11+
-- GCP project with Vertex AI enabled (for production mode)
-- Gemini API key or GCP service account
-
-### Local Development
+Paths are root-absolute, so open the site through a local server:
 
 ```bash
-pip install -r requirements.txt
-python real_estate_rag_prototype.py
+python3 -m http.server 8000
 ```
 
-### API Endpoint
+Then visit http://localhost:8000.
 
-```bash
-uvicorn real_estate_rag_prototype:app --reload
-```
+## Notes
 
-The FastAPI server starts at `http://localhost:8000` with interactive docs at `/docs`.
-
-## Production Notes
-
-- **Vector store swap:** ChromaDB is for local dev/prototyping. Switch to Vertex AI Vector Search for production scale and managed infrastructure.
-- **Grounded generation:** Gemini 1.5 Pro provides responses with source attribution back to specific document sections.
-- **Deployment path:** Cloud Run + Vertex AI Vector Search + Gemini API on GCP.
-- **Critical:** Do not replace the custom chunking logic with default recursive text splitters — table-aware chunking is the core differentiator of this system.
-- **FastAPI endpoint** supports async and is production-ready for containerized deployment.
+- Links to the old single-page anchors (`/#services`, `/#about`, and so on) are forwarded to the new pages by a small script in `index.html`.
+- `index-old.html` is an earlier version kept for reference.
